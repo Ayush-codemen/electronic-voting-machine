@@ -1,0 +1,130 @@
+=================================================================
+          ELECTRONIC VOTING MACHINE - VOTING PROCESS FLOWCHART
+=================================================================
+
+START HERE
+    |
+    v
+┌─────────────────────────────────────────┐
+│   VISIT: http://localhost:3000          │
+│   Click: Voter Portal (Purple Card)     │
+└─────────────────────────────────────────┘
+    |
+    +─────────────────────────────────────+
+    |                                     |
+    v                                     v
+┌──────────────┐                  ┌────────────────┐
+│  FIRST TIME? │                  │  ALREADY HAVE  │
+│  NO ACCOUNT  │                  │  ACCOUNT?      │
+└──────────────┘                  └────────────────┘
+    |                                     |
+    v                                     v
+┌─────────────────────────────────────────────────┐
+│ STEP 1: REGISTER                                │
+│ Fill: Name, Father's Name, DOB, Gender         │
+│ Fill: Aadhaar, Voter ID, Phone, Email          │
+│ Fill: Address                                   │
+│ Create: Password                                │
+│ Submit: Registration Form                       │
+└─────────────────────────────────────────────────┘
+    |
+    v
+┌─────────────────────────────────────────────────┐
+│ STEP 2: WAITING FOR APPROVAL                    │
+│ • Officer verifies your documents               │
+│ • Takes 1-2 days                                │
+│ • Status changes to: APPROVED                   │
+│ • You'll get notification                       │
+└─────────────────────────────────────────────────┘
+    |
+    v
+┌─────────────────────────────────────────────────┐
+│ STEP 3: LOGIN                                   │
+│ • Go to Voter Login page                        │
+│ • Enter: Voter ID / Email                       │
+│ • Enter: Password                               │
+│ • Click: Login                                  │
+└─────────────────────────────────────────────────┘
+    |
+    v
+┌─────────────────────────────────────────────────┐
+│ STEP 4: VOTER DASHBOARD                         │
+│ • See available elections                       │
+│ • See active, past, upcoming elections          │
+│ • Click: "Vote Now" on desired election         │
+└─────────────────────────────────────────────────┘
+    |
+    v
+┌─────────────────────────────────────────────────┐
+│ STEP 5: EVM VOTING BOOTH                        │
+│                                                 │
+│  🟡 YELLOW LIGHT: WAITING                       │
+│     → Officer approves you                      │
+│                                                 │
+│  🟢 GREEN LIGHT: READY                          │
+│     → Select your candidate                     │
+│     → Click candidate card                      │
+│     → Review your choice                        │
+│     → Click "Confirm Vote"                      │
+│                                                 │
+│  🔵 BLUE LIGHT: VOTING                          │
+│     → Vote is recording                         │
+│     → Wait 2-3 seconds                          │
+│     → Don't click anything                      │
+│                                                 │
+│  🔴 RED LIGHT: VOTED                            │
+│     → Vote successfully recorded                │
+│     → Receipt displayed                         │
+└─────────────────────────────────────────────────┘
+    |
+    v
+┌─────────────────────────────────────────────────┐
+│ STEP 6: RECEIPT                                 │
+│ • Save Receipt ID: REC-XXXX-XXXXX              │
+│ • Write it down / Screenshot it                │
+│ • Print it (optional)                          │
+│ • Use it to verify your vote later             │
+└─────────────────────────────────────────────────┘
+    |
+    v
+┌─────────────────────────────────────────────────┐
+│ VOTING COMPLETE! ✓                              │
+│ • Your vote is anonymous                        │
+│ • Vote is securely recorded                     │
+│ • Cannot be changed                             │
+│ • View election results                         │
+│ • Return to dashboard                           │
+└─────────────────────────────────────────────────┘
+    |
+    v
+  END
+
+=================================================================
+IMPORTANT NOTES:
+=================================================================
+
+🟢 READY STATE (GREEN LIGHT)
+  • You can select candidate
+  • Click to select
+  • Status: Ready to vote
+
+🔴 VOTED STATE (RED LIGHT)
+  • Vote is final
+  • Cannot be changed
+  • Receipt proves you voted
+
+📋 RECEIPT ID USES:
+  • Verify vote was recorded
+  • Proof of voting
+  • Unique identifier
+  • Keeps vote anonymous
+
+=================================================================
+TEST CREDENTIALS:
+=================================================================
+
+VOTER LOGIN:
+  Email: voter@example.com
+  Password: voter123
+
+=================================================================
